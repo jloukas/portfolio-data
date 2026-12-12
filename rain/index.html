@@ -12,7 +12,7 @@
   main { max-width:960px; margin:0 auto; padding:20px 16px 40px; }
   h1 { font-size:22px; margin:0 0 4px; }
   .lead { color:var(--ink-2); margin:0 0 14px; }
-  #map { height:min(62vh,520px); border-radius:10px; border:1px solid var(--line); background:var(--surface); }
+  #map { width:100%; aspect-ratio:16/10; max-height:560px; border-radius:10px; border:1px solid var(--line); background:#ffffff; }
   .legend { display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin:12px 0 4px; font-size:13px; color:var(--ink-2); }
   .ramp { display:flex; align-items:center; gap:2px; }
   .ramp span { width:26px; height:12px; display:inline-block; }
@@ -21,7 +21,8 @@
   .dot { width:14px; height:14px; border-radius:50%; background:#9dc8f7; display:inline-block; }
   .dot.wet { box-shadow:0 0 0 2px #fff, 0 0 0 4px #1a1a1a; }
   .dot.trace { outline:2px dashed #1a1a1a; outline-offset:2px; }
-  table { width:100%; border-collapse:collapse; margin-top:18px; background:var(--surface); border-radius:10px; overflow:hidden; font-size:14px; }
+  .tblwrap { overflow-x:auto; margin-top:18px; border-radius:10px; }
+  table { width:100%; min-width:520px; border-collapse:collapse; background:var(--surface); font-size:14px; }
   th, td { text-align:left; padding:7px 10px; border-bottom:1px solid var(--line); }
   th { font-weight:600; color:var(--ink-2); font-size:12px; text-transform:uppercase; letter-spacing:.03em; cursor:pointer; }
   td.num { text-align:right; font-variant-numeric:tabular-nums; }
@@ -42,19 +43,20 @@
     <span class="key"><span class="dot wet"></span>Rain measured today</span>
     <span class="key"><span class="dot trace"></span>Trace only</span>
   </div>
-  <table id="tbl" aria-label="Rain by city">
+  <div class="tblwrap"><table id="tbl" aria-label="Rain by city">
     <thead><tr>
       <th data-k="city">City</th><th data-k="max_pop_rest_of_day" class="num">Chance, rest of day</th>
       <th data-k="pop_next_hour" class="num">Next hour</th><th data-k="rain_so_far_in" class="num">Rain so far (in)</th>
       <th data-k="next_hour_text">Now</th>
     </tr></thead>
     <tbody></tbody>
-  </table>
+  </table></div>
   <p class="src">Data: National Weather Service hourly forecasts (api.weather.gov) and airport station observations
-    via the Iowa Environmental Mesonet. Each city's day runs midnight to midnight local standard time. "Chance" is
+    via the Iowa Environmental Mesonet. State outlines: US Census Bureau via us-atlas. Each city's day runs midnight to midnight local standard time. "Chance" is
     the highest hourly probability of precipitation left in the day. Updated hourly by an automated job.</p>
 </main>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="topojson-client.min.js"></script>
 <script>
 const STEPS = ["#84b9f3", "#519ced", "#257de0", "#1b64be", "#0f4a96"];   // 0-20, 20-40, 40-60, 60-80, 80-100
 const color = p => p == null || isNaN(p) ? "#c9c9c9" : STEPS[Math.min(4, Math.floor(p / 20))];
@@ -73,10 +75,14 @@ function parseCSV(text) {
   return rows.filter(r => r.length === head.length).map(r => Object.fromEntries(head.map((h, i) => [h, r[i]])));
 }
 
-const map = L.map("map", { scrollWheelZoom: false }).setView([38.5, -96], 4);
-L.tileLayer("https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png", {
-  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/">CARTO</a>',
-  subdomains: "abcd", maxZoom: 10 }).addTo(map);
+const map = L.map("map", { scrollWheelZoom: false, attributionControl: false, zoomSnap: 0.25, zoomControl: false }).setView([38.5, -96], 4);
+L.control.zoom({ position: "bottomright" }).addTo(map);
+// Plain state outlines, no tile service: US Census boundaries via us-atlas (ISC), drawn locally.
+fetch("us-states-10m.json").then(r => r.json()).then(us => {
+  L.geoJSON(topojson.feature(us, us.objects.states), {
+    style: { color: "#c9c9c9", weight: 1, fillColor: "#f1f1ef", fillOpacity: 1 }, interactive: false
+  }).addTo(map).bringToBack();
+}).catch(() => {});
 
 let data = [], sortKey = "max_pop_rest_of_day", sortDesc = true;
 
@@ -114,7 +120,7 @@ fetch("latest.csv", { cache: "no-store" }).then(r => { if (!r.ok) throw new Erro
       L.circleMarker([lat, lon], { radius: 9, fillColor: color(p), fillOpacity: 1, ...ring, interactive: false }).addTo(map);
     });
     const pts = data.map(r => [parseFloat(r.lat), parseFloat(r.lon)]).filter(p => !isNaN(p[0]) && !isNaN(p[1]));
-    if (pts.length) map.fitBounds(pts, { padding: [24, 24] });
+    if (pts.length) map.fitBounds(pts, { padding: [28, 28] });
     render();
   })
   .catch(e => { document.getElementById("lead").innerHTML = `<span class="err">Couldn't load the data (${e.message}).</span>`; });
