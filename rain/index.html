@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Will it rain today? NWS forecast and observed rain by city</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+  :root { --ink:#1a1a1a; --ink-2:#5b5b5b; --line:#e3e3e3; --surface:#ffffff; --bg:#f6f6f4; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width:960px; margin:0 auto; padding:20px 16px 40px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  .lead { color:var(--ink-2); margin:0 0 14px; }
+  #map { height:min(62vh,520px); border-radius:10px; border:1px solid var(--line); background:var(--surface); }
+  .legend { display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin:12px 0 4px; font-size:13px; color:var(--ink-2); }
+  .ramp { display:flex; align-items:center; gap:2px; }
+  .ramp span { width:26px; height:12px; display:inline-block; }
+  .ramp span:first-child { border-radius:4px 0 0 4px; } .ramp span:last-child { border-radius:0 4px 4px 0; }
+  .key { display:inline-flex; align-items:center; gap:6px; }
+  .dot { width:14px; height:14px; border-radius:50%; background:#9dc8f7; display:inline-block; }
+  .dot.wet { box-shadow:0 0 0 2px #fff, 0 0 0 4px #1a1a1a; }
+  .dot.trace { outline:2px dashed #1a1a1a; outline-offset:2px; }
+  table { width:100%; border-collapse:collapse; margin-top:18px; background:var(--surface); border-radius:10px; overflow:hidden; font-size:14px; }
+  th, td { text-align:left; padding:7px 10px; border-bottom:1px solid var(--line); }
+  th { font-weight:600; color:var(--ink-2); font-size:12px; text-transform:uppercase; letter-spacing:.03em; cursor:pointer; }
+  td.num { text-align:right; font-variant-numeric:tabular-nums; }
+  .src { font-size:12px; color:var(--ink-2); margin-top:16px; }
+  .err { color:#b42318; }
+  .leaflet-tooltip { font:13px/1.35 system-ui,sans-serif; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Will it rain today?</h1>
+  <p class="lead" id="lead">Loading the latest hour…</p>
+  <div id="map" role="img" aria-label="Map of US cities colored by the NWS chance of rain for the rest of today"></div>
+  <div class="legend" aria-hidden="true">
+    <span>Highest hourly chance of rain, rest of today</span>
+    <span class="ramp"><span style="background:#84b9f3"></span><span style="background:#519ced"></span><span style="background:#257de0"></span><span style="background:#1b64be"></span><span style="background:#0f4a96"></span></span>
+    <span>0% → 100%</span>
+    <span class="key"><span class="dot wet"></span>Rain measured today</span>
+    <span class="key"><span class="dot trace"></span>Trace only</span>
+  </div>
+  <table id="tbl" aria-label="Rain by city">
+    <thead><tr>
+      <th data-k="city">City</th><th data-k="max_pop_rest_of_day" class="num">Chance, rest of day</th>
+      <th data-k="pop_next_hour" class="num">Next hour</th><th data-k="rain_so_far_in" class="num">Rain so far (in)</th>
+      <th data-k="next_hour_text">Now</th>
+    </tr></thead>
+    <tbody></tbody>
+  </table>
+  <p class="src">Data: National Weather Service hourly forecasts (api.weather.gov) and airport station observations
+    via the Iowa Environmental Mesonet. Each city's day runs midnight to midnight local standard time. "Chance" is
+    the highest hourly probability of precipitation left in the day. Updated hourly by an automated job.</p>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const STEPS = ["#84b9f3", "#519ced", "#257de0", "#1b64be", "#0f4a96"];   // 0-20, 20-40, 40-60, 60-80, 80-100
+const color = p => p == null || isNaN(p) ? "#c9c9c9" : STEPS[Math.min(4, Math.floor(p / 20))];
+const pct = v => v === "" || v == null || isNaN(v) ? "–" : Math.round(v) + "%";
+
+function parseCSV(text) {
+  text = text.replace(/\r\n?/g, "\n");
+  const rows = [], re = /("([^"]|"")*"|[^,\n]*)(,|\n|$)/g;
+  let row = [], m;
+  while ((m = re.exec(text)) && m[0] !== "") {
+    let v = m[1]; if (v.startsWith('"')) v = v.slice(1, -1).replace(/""/g, '"');
+    row.push(v);
+    if (m[3] !== ",") { rows.push(row); row = []; }
+  }
+  const head = rows.shift();
+  return rows.filter(r => r.length === head.length).map(r => Object.fromEntries(head.map((h, i) => [h, r[i]])));
+}
+
+const map = L.map("map", { scrollWheelZoom: false }).setView([38.5, -96], 4);
+L.tileLayer("https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png", {
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/">CARTO</a>',
+  subdomains: "abcd", maxZoom: 10 }).addTo(map);
+
+let data = [], sortKey = "max_pop_rest_of_day", sortDesc = true;
+
+function render() {
+  const tb = document.querySelector("#tbl tbody");
+  const rows = [...data].sort((a, b) => {
+    const x = a[sortKey], y = b[sortKey], nx = parseFloat(x), ny = parseFloat(y);
+    const c = !isNaN(nx) && !isNaN(ny) ? nx - ny : String(x).localeCompare(String(y));
+    return sortDesc ? -c : c;
+  });
+  tb.innerHTML = rows.map(r => `<tr><td>${r.city} <span style="color:var(--ink-2)">${r.name}</span></td>
+    <td class="num">${pct(parseFloat(r.max_pop_rest_of_day))}</td><td class="num">${pct(parseFloat(r.pop_next_hour))}</td>
+    <td class="num">${r.so_far === "trace" ? "trace" : (+r.rain_so_far_in).toFixed(2)}</td><td>${r.next_hour_text}</td></tr>`).join("");
+}
+
+document.querySelectorAll("th[data-k]").forEach(th => th.addEventListener("click", () => {
+  const k = th.dataset.k; sortDesc = sortKey === k ? !sortDesc : true; sortKey = k; render();
+}));
+
+fetch("latest.csv", { cache: "no-store" }).then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+  .then(text => {
+    data = parseCSV(text);
+    const wet = data.filter(r => r.so_far === "wet").length;
+    const upd = data[0] ? new Date(data[0].updated_utc.replace("Z", ":00Z")) : null;
+    document.getElementById("lead").textContent =
+      `${data.length} cities · ${wet} ${wet === 1 ? "has" : "have"} measured rain so far today` +
+      (upd ? ` · updated ${upd.toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit", timeZoneName: "short" })}` : "");
+    data.forEach(r => {
+      const lat = parseFloat(r.lat), lon = parseFloat(r.lon); if (isNaN(lat) || isNaN(lon)) return;
+      const p = parseFloat(r.max_pop_rest_of_day);
+      const ring = r.so_far === "wet" ? { color: "#1a1a1a", weight: 3 } : r.so_far === "trace"
+        ? { color: "#1a1a1a", weight: 2, dashArray: "3 3" } : { color: "#ffffff", weight: 2 };
+      // hit target larger than the mark
+      L.circleMarker([lat, lon], { radius: 16, stroke: false, fillOpacity: 0 }).addTo(map).bindTooltip(tip(r));
+      L.circleMarker([lat, lon], { radius: 9, fillColor: color(p), fillOpacity: 1, ...ring, interactive: false }).addTo(map);
+    });
+    const pts = data.map(r => [parseFloat(r.lat), parseFloat(r.lon)]).filter(p => !isNaN(p[0]) && !isNaN(p[1]));
+    if (pts.length) map.fitBounds(pts, { padding: [24, 24] });
+    render();
+  })
+  .catch(e => { document.getElementById("lead").innerHTML = `<span class="err">Couldn't load the data (${e.message}).</span>`; });
+
+function tip(r) {
+  const so = r.so_far === "wet" ? `${(+r.rain_so_far_in).toFixed(2)} in so far` : r.so_far === "trace" ? "trace so far"
+    : r.so_far === "dry" ? "dry so far" : "no observations";
+  return `<b>${r.city}</b> ${r.name}<br>Chance rest of day: <b>${pct(parseFloat(r.max_pop_rest_of_day))}</b><br>` +
+    `Next hour: ${pct(parseFloat(r.pop_next_hour))} · ${r.next_hour_text || "–"}<br>${so}`;
+}
+</script>
+</body>
+</html>
