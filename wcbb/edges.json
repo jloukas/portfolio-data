@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-14",
- "updated_utc": "2026-12-14T21:30:41Z",
+ "updated_utc": "2026-12-14T23:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC14SCSTUGA",
@@ -44,10 +44,7 @@
    "model_home": 0.668,
    "away_ticker": "KXNCAAWBGAME-26DEC14CLEVAKR-CLEV",
    "home_ticker": "KXNCAAWBGAME-26DEC14CLEVAKR-AKR",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC14COOKFLA",
