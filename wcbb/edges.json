@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-14",
- "updated_utc": "2026-12-14T23:50:15Z",
+ "updated_utc": "2026-12-15T02:50:30Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC14SCSTUGA",
@@ -122,7 +122,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC14UTEPCSB-CSB",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
