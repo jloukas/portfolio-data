@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-15",
- "updated_utc": "2026-12-15T10:50:15Z",
+ "updated_utc": "2026-12-15T12:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC15WCUCLEM",
@@ -66,7 +66,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC15COFCGASO-GASO",
    "bet": {
     "team": "away",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
