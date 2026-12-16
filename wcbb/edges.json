@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-16",
- "updated_utc": "2026-12-16T10:50:15Z",
+ "updated_utc": "2026-12-16T17:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC16WINCHAR",
@@ -37,10 +37,7 @@
    "model_home": 0.151,
    "away_ticker": "KXNCAAWBGAME-26DEC16NWLCHI-NW",
    "home_ticker": "KXNCAAWBGAME-26DEC16NWLCHI-LCHI",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC16UALRTEX",
