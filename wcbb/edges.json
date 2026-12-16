@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-16",
- "updated_utc": "2026-12-16T17:50:15Z",
+ "updated_utc": "2026-12-16T22:50:07Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC16WINCHAR",
@@ -67,10 +67,7 @@
    "model_home": 0.691,
    "away_ticker": "KXNCAAWBGAME-26DEC16RADCHAT-RAD",
    "home_ticker": "KXNCAAWBGAME-26DEC16RADCHAT-CHAT",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC16GASTCCAR",
