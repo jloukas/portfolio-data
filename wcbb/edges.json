@@ -1,14 +1,14 @@
 {
  "format": 1,
  "date": "2026-12-16",
- "updated_utc": "2026-12-16T06:50:15Z",
+ "updated_utc": "2026-12-16T10:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC16WINCHAR",
    "away": "Winthrop",
    "home": "Charlotte",
    "tip_utc": "2026-12-16T16:00:00Z",
-   "model_home": 0.864,
+   "model_home": 0.859,
    "away_ticker": "KXNCAAWBGAME-26DEC16WINCHAR-WIN",
    "home_ticker": "KXNCAAWBGAME-26DEC16WINCHAR-CHAR",
    "bet": {
@@ -21,7 +21,7 @@
    "away": "Tennessee Tech",
    "home": "Gardner-Webb",
    "tip_utc": "2026-12-16T16:00:00Z",
-   "model_home": 0.248,
+   "model_home": 0.247,
    "away_ticker": "KXNCAAWBGAME-26DEC16TNTCWEBB-TNTC",
    "home_ticker": "KXNCAAWBGAME-26DEC16TNTCWEBB-WEBB",
    "bet": {
@@ -34,7 +34,7 @@
    "away": "Northwestern",
    "home": "Loyola Chicago",
    "tip_utc": "2026-12-16T17:00:00Z",
-   "model_home": 0.15,
+   "model_home": 0.151,
    "away_ticker": "KXNCAAWBGAME-26DEC16NWLCHI-NW",
    "home_ticker": "KXNCAAWBGAME-26DEC16NWLCHI-LCHI",
    "bet": {
@@ -57,7 +57,7 @@
    "away": "North Florida",
    "home": "Texas Tech",
    "tip_utc": "2026-12-16T17:30:00Z",
-   "model_home": 0.978,
+   "model_home": 0.979,
    "away_ticker": "KXNCAAWBGAME-26DEC16UNFTTU-UNF",
    "home_ticker": "KXNCAAWBGAME-26DEC16UNFTTU-TTU",
    "bet": null
@@ -67,7 +67,7 @@
    "away": "Radford",
    "home": "Chattanooga",
    "tip_utc": "2026-12-16T22:00:00Z",
-   "model_home": 0.695,
+   "model_home": 0.691,
    "away_ticker": "KXNCAAWBGAME-26DEC16RADCHAT-RAD",
    "home_ticker": "KXNCAAWBGAME-26DEC16RADCHAT-CHAT",
    "bet": {
@@ -80,7 +80,7 @@
    "away": "Georgia State",
    "home": "Coastal Carolina",
    "tip_utc": "2026-12-16T23:00:00Z",
-   "model_home": 0.957,
+   "model_home": 0.956,
    "away_ticker": "KXNCAAWBGAME-26DEC16GASTCCAR-GAST",
    "home_ticker": "KXNCAAWBGAME-26DEC16GASTCCAR-CCAR",
    "bet": {
@@ -93,7 +93,7 @@
    "away": "Western Kentucky",
    "home": "Holy Cross",
    "tip_utc": "2026-12-16T23:00:00Z",
-   "model_home": 0.608,
+   "model_home": 0.606,
    "away_ticker": "KXNCAAWBGAME-26DEC16WKUHC-WKU",
    "home_ticker": "KXNCAAWBGAME-26DEC16WKUHC-HC",
    "bet": {
@@ -116,7 +116,7 @@
    "away": "North Carolina A&T",
    "home": "North Carolina Central",
    "tip_utc": "2026-12-16T23:00:00Z",
-   "model_home": 0.189,
+   "model_home": 0.184,
    "away_ticker": "KXNCAAWBGAME-26DEC16NCATNCCU-NCAT",
    "home_ticker": "KXNCAAWBGAME-26DEC16NCATNCCU-NCCU",
    "bet": {
@@ -129,7 +129,7 @@
    "away": "Elon",
    "home": "Presbyterian",
    "tip_utc": "2026-12-16T23:00:00Z",
-   "model_home": 0.017,
+   "model_home": 0.016,
    "away_ticker": "KXNCAAWBGAME-26DEC16ELONPRE-ELON",
    "home_ticker": "KXNCAAWBGAME-26DEC16ELONPRE-PRE",
    "bet": {
@@ -172,7 +172,7 @@
    "away": "UTSA",
    "home": "Texas State",
    "tip_utc": "2026-12-16T23:30:00Z",
-   "model_home": 0.646,
+   "model_home": 0.642,
    "away_ticker": "KXNCAAWBGAME-26DEC16UTSATXST-UTSA",
    "home_ticker": "KXNCAAWBGAME-26DEC16UTSATXST-TXST",
    "bet": {
@@ -205,7 +205,7 @@
    "away": "Columbia",
    "home": "Fairfield",
    "tip_utc": "2026-12-17T00:00:00Z",
-   "model_home": 0.57,
+   "model_home": 0.567,
    "away_ticker": "KXNCAAWBGAME-26DEC16CLMBFAIR-CLMB",
    "home_ticker": "KXNCAAWBGAME-26DEC16CLMBFAIR-FAIR",
    "bet": {
@@ -218,7 +218,7 @@
    "away": "George Mason",
    "home": "Florida Gulf Coast",
    "tip_utc": "2026-12-17T00:00:00Z",
-   "model_home": 0.433,
+   "model_home": 0.439,
    "away_ticker": "KXNCAAWBGAME-26DEC16GMUFGCU-GMU",
    "home_ticker": "KXNCAAWBGAME-26DEC16GMUFGCU-FGCU",
    "bet": {
@@ -231,7 +231,7 @@
    "away": "Mercer",
    "home": "High Point",
    "tip_utc": "2026-12-17T00:00:00Z",
-   "model_home": 0.894,
+   "model_home": 0.89,
    "away_ticker": "KXNCAAWBGAME-26DEC16MERHP-MER",
    "home_ticker": "KXNCAAWBGAME-26DEC16MERHP-HP",
    "bet": {
@@ -244,7 +244,7 @@
    "away": "Austin Peay",
    "home": "Lipscomb",
    "tip_utc": "2026-12-17T00:00:00Z",
-   "model_home": 0.156,
+   "model_home": 0.153,
    "away_ticker": "KXNCAAWBGAME-26DEC16PEAYLIP-PEAY",
    "home_ticker": "KXNCAAWBGAME-26DEC16PEAYLIP-LIP",
    "bet": null
@@ -287,7 +287,7 @@
    "away": "Duke",
    "home": "UCLA",
    "tip_utc": "2026-12-17T00:00:00Z",
-   "model_home": 0.567,
+   "model_home": 0.564,
    "away_ticker": "KXNCAAWBGAME-26DEC16DUKEUCLA-DUKE",
    "home_ticker": "KXNCAAWBGAME-26DEC16DUKEUCLA-UCLA",
    "bet": {
@@ -340,7 +340,7 @@
    "away": "UT Arlington",
    "home": "Missouri State",
    "tip_utc": "2026-12-17T00:30:00Z",
-   "model_home": 0.878,
+   "model_home": 0.871,
    "away_ticker": "KXNCAAWBGAME-26DEC16UTAMOSU-UTA",
    "home_ticker": "KXNCAAWBGAME-26DEC16UTAMOSU-MOSU",
    "bet": null
@@ -363,7 +363,7 @@
    "away": "Ohio",
    "home": "Saint Louis",
    "tip_utc": "2026-12-17T01:00:00Z",
-   "model_home": 0.619,
+   "model_home": 0.626,
    "away_ticker": "KXNCAAWBGAME-26DEC16OHIOSLU-OHIO",
    "home_ticker": "KXNCAAWBGAME-26DEC16OHIOSLU-SLU",
    "bet": {
@@ -376,7 +376,7 @@
    "away": "Utah State",
    "home": "Idaho",
    "tip_utc": "2026-12-17T02:00:00Z",
-   "model_home": 0.979,
+   "model_home": 0.978,
    "away_ticker": "KXNCAAWBGAME-26DEC16USUIDHO-USU",
    "home_ticker": "KXNCAAWBGAME-26DEC16USUIDHO-IDHO",
    "bet": {
@@ -402,7 +402,7 @@
    "away": "UNLV",
    "home": "Washington State",
    "tip_utc": "2026-12-17T02:00:00Z",
-   "model_home": 0.359,
+   "model_home": 0.352,
    "away_ticker": "KXNCAAWBGAME-26DEC16UNLVWSU-UNLV",
    "home_ticker": "KXNCAAWBGAME-26DEC16UNLVWSU-WSU",
    "bet": {
