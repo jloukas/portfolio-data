@@ -1,39 +1,39 @@
 city,name,station,lat,lon,zone,day,rain_so_far_in,so_far,max_pop_rest_of_day,pop_next_hour,next_hour_text,obs_latest_utc,forecast_fetched_utc,updated_utc
-ABQ,"Albuquerque, Albuquerque International Airport",ABQ,35.04167,-106.61472,Mountain,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T12:52Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-ATL,"Atlanta, Hartsfield - Jackson Atlanta International Airport",ATL,33.64028,-84.42694,Eastern,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T12:52Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-AUS,Austin-Bergstrom International Airport,AUS,30.18304,-97.67987,Central,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T12:53Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-BOS,"Boston, Logan International Airport",BOS,42.36056,-71.01056,Eastern,2026-12-16,0.13,wet,54.0,36.0,Chance Light Rain,2026-12-16T13:01Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-CHI,"Chicago, Chicago-O'Hare International Airport",ORD,41.97972,-87.90444,Central,2026-12-16,0.0,dry,15.0,1.0,Sunny,2026-12-16T12:51Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-CLE,Cleveland Hopkins International Airport,CLE,41.40569,-81.85193,Eastern,2026-12-16,0.01,wet,17.0,17.0,Slight Chance Snow Showers,2026-12-16T12:51Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-CLL,"College Station, Easterwood Field",CLL,30.58222,-96.36167,Central,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T12:53Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-CMH,John Glenn Columbus International Airport,CMH,39.9907,-82.87691,Eastern,2026-12-16,0.0,dry,25.0,25.0,Chance Snow Showers,2026-12-16T12:51Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-DAL,Dallas/Fort Worth International Airport,DFW,32.89743,-97.02196,Central,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T12:53Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-DC,"Washington/Reagan National Airport, DC",DCA,38.84833,-77.03417,Eastern,2026-12-16,0.0,trace,13.0,13.0,Mostly Cloudy,2026-12-16T12:52Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-DEN,"Denver, Denver International Airport",DEN,39.84658,-104.65622,Mountain,2026-12-16,0.0,dry,1.0,1.0,Partly Sunny,2026-12-16T12:53Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-DTW,"Detroit, Detroit Metropolitan Wayne County Airport",DTW,42.23139,-83.33083,Eastern,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T12:53Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-EWR,"Newark, Newark International Airport",EWR,40.6825,-74.16944,Eastern,2026-12-16,0.04,wet,42.0,37.0,Chance Rain Showers,2026-12-16T12:51Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-HOU,"Houston, Houston Hobby Airport",HOU,29.6375,-95.2825,Central,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T12:53Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-IND,Indianapolis International Airport,IND,39.72518,-86.2816,Eastern,2026-12-16,0.0,trace,0.0,0.0,Sunny,2026-12-16T12:54Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-LAX,"Los Angeles, Los Angeles International Airport",LAX,33.93806,-118.38889,Pacific,2026-12-16,0.0,dry,0.0,0.0,Mostly Clear,2026-12-16T12:53Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-LEX,Lexington Blue Grass Airport,LEX,38.0339,-84.61146,Eastern,2026-12-16,0.08,wet,2.0,2.0,Mostly Cloudy,2026-12-16T12:54Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-LV,Harry Reid International Airport,LAS,36.07188,-115.1634,Pacific,2026-12-16,0.0,dry,0.0,0.0,Clear,2026-12-16T12:56Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-MIA,"Miami, Miami International Airport",MIA,25.79056,-80.31639,Eastern,2026-12-16,0.0,trace,11.0,11.0,Mostly Cloudy,2026-12-16T12:53Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-MIN,"Minneapolis, Minneapolis-St. Paul International Airport",MSP,44.88306,-93.22889,Central,2026-12-16,0.0,dry,88.0,1.0,Mostly Cloudy,2026-12-16T12:53Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-MKE,"Milwaukee, General Mitchell International Airport",MKE,42.955,-87.90444,Central,2026-12-16,0.0,dry,10.0,0.0,Sunny,2026-12-16T12:52Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-NOLA,"New Orleans, New Orleans International Airport",MSY,29.99278,-90.25083,Central,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T12:53Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-NYC,"New York City, Central Park",NYC,40.78333,-73.96667,Eastern,2026-12-16,0.07,wet,44.0,37.0,Chance Rain Showers,2026-12-16T12:51Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-OKC,"Oklahoma City, Will Rogers World Airport",OKC,35.38861,-97.60028,Central,2026-12-16,0.0,dry,1.0,0.0,Sunny,2026-12-16T12:52Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-ORL,Orlando International Airport,MCO,28.41826,-81.32413,Eastern,2026-12-16,0.0,dry,0.0,0.0,Mostly Sunny,2026-12-16T12:53Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-PHIL,"Philadelphia, Philadelphia International Airport",PHL,39.87327,-75.22678,Eastern,2026-12-16,0.02,wet,48.0,43.0,Chance Rain Showers,2026-12-16T13:02Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-PIT,Pittsburgh International Airport,PIT,40.4846,-80.21447,Eastern,2026-12-16,0.04,wet,15.0,15.0,Slight Chance Light Snow,2026-12-16T13:08Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-PVD,Rhode Island TF Green International Airport,PVD,41.72233,-71.42772,Eastern,2026-12-16,0.12,wet,41.0,37.0,Chance Light Rain,2026-12-16T12:51Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-SAN,San Diego International Airport,SAN,32.73361,-117.18306,Pacific,2026-12-16,0.0,dry,0.0,0.0,Mostly Clear,2026-12-16T12:51Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-SATX,"San Antonio, San Antonio International Airport",SAT,29.53278,-98.46361,Central,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T12:51Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-SDF,Louisville Muhammad Ali International Airport,SDF,38.17406,-85.7365,Eastern,2026-12-16,0.0,trace,0.0,0.0,Sunny,2026-12-16T12:56Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-SEA,"Seattle, Seattle-Tacoma International Airport",SEA,47.44472,-122.31361,Pacific,2026-12-16,0.0,dry,98.0,3.0,Cloudy,2026-12-16T12:53Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-SFO,"San Francisco, San Francisco International Airport",SFO,37.61961,-122.36558,Pacific,2026-12-16,0.0,dry,0.0,0.0,Partly Cloudy,2026-12-16T12:56Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-SGF,Springfield-Branson National Airport,SGF,37.23972,-93.38972,Central,2026-12-16,0.0,dry,61.0,0.0,Sunny,2026-12-16T12:52Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-STL,St. Louis Lambert International Airport,STL,38.7525,-90.37361,Central,2026-12-16,0.0,dry,25.0,0.0,Sunny,2026-12-16T12:51Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-TPA,"Tampa, Tampa International Airport",TPA,27.96139,-82.54028,Eastern,2026-12-16,0.0,dry,0.0,0.0,Mostly Sunny,2026-12-16T12:53Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-TTN,Trenton-Mercer Airport,TTN,40.27639,-74.81639,Eastern,2026-12-16,0.08,wet,50.0,46.0,Chance Rain Showers,2026-12-16T12:53Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
-WPB,President Donald J. Trump International Airport,DJT,26.6851,-80.09919,Eastern,2026-12-16,0.38,wet,7.0,7.0,Mostly Cloudy,2026-12-16T12:53Z,2026-12-16T13:10:35Z,2026-12-16T13:35Z
+ABQ,"Albuquerque, Albuquerque International Airport",ABQ,35.04167,-106.61472,Mountain,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T13:52Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+ATL,"Atlanta, Hartsfield - Jackson Atlanta International Airport",ATL,33.64028,-84.42694,Eastern,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T13:52Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+AUS,Austin-Bergstrom International Airport,AUS,30.18304,-97.67987,Central,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T13:53Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+BOS,"Boston, Logan International Airport",BOS,42.36056,-71.01056,Eastern,2026-12-16,0.14,wet,54.0,45.0,Chance Light Rain,2026-12-16T14:02Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+CHI,"Chicago, Chicago-O'Hare International Airport",ORD,41.97972,-87.90444,Central,2026-12-16,0.0,dry,15.0,0.0,Sunny,2026-12-16T13:51Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+CLE,Cleveland Hopkins International Airport,CLE,41.40569,-81.85193,Eastern,2026-12-16,0.01,wet,13.0,13.0,Mostly Sunny,2026-12-16T13:51Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+CLL,"College Station, Easterwood Field",CLL,30.58222,-96.36167,Central,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T13:53Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+CMH,John Glenn Columbus International Airport,CMH,39.9907,-82.87691,Eastern,2026-12-16,0.0,dry,16.0,16.0,Slight Chance Snow Showers,2026-12-16T13:51Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+DAL,Dallas/Fort Worth International Airport,DFW,32.89743,-97.02196,Central,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T13:53Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+DC,"Washington/Reagan National Airport, DC",DCA,38.84833,-77.03417,Eastern,2026-12-16,0.0,trace,13.0,13.0,Mostly Cloudy,2026-12-16T13:52Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+DEN,"Denver, Denver International Airport",DEN,39.84658,-104.65622,Mountain,2026-12-16,0.0,dry,1.0,1.0,Partly Sunny,2026-12-16T13:53Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+DTW,"Detroit, Detroit Metropolitan Wayne County Airport",DTW,42.23139,-83.33083,Eastern,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T13:53Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+EWR,"Newark, Newark International Airport",EWR,40.6825,-74.16944,Eastern,2026-12-16,0.04,wet,42.0,37.0,Chance Rain Showers,2026-12-16T13:51Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+HOU,"Houston, Houston Hobby Airport",HOU,29.6375,-95.2825,Central,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T13:53Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+IND,Indianapolis International Airport,IND,39.72518,-86.2816,Eastern,2026-12-16,0.0,trace,0.0,0.0,Sunny,2026-12-16T13:54Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+LAX,"Los Angeles, Los Angeles International Airport",LAX,33.93806,-118.38889,Pacific,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T13:53Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+LEX,Lexington Blue Grass Airport,LEX,38.0339,-84.61146,Eastern,2026-12-16,0.08,wet,1.0,1.0,Partly Sunny,2026-12-16T13:54Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+LV,Harry Reid International Airport,LAS,36.07188,-115.1634,Pacific,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T13:56Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+MIA,"Miami, Miami International Airport",MIA,25.79056,-80.31639,Eastern,2026-12-16,0.0,trace,11.0,11.0,Mostly Cloudy,2026-12-16T13:53Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+MIN,"Minneapolis, Minneapolis-St. Paul International Airport",MSP,44.88306,-93.22889,Central,2026-12-16,0.0,dry,88.0,1.0,Cloudy,2026-12-16T13:53Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+MKE,"Milwaukee, General Mitchell International Airport",MKE,42.955,-87.90444,Central,2026-12-16,0.0,dry,10.0,0.0,Sunny,2026-12-16T13:52Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+NOLA,"New Orleans, New Orleans International Airport",MSY,29.99278,-90.25083,Central,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T13:53Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+NYC,"New York City, Central Park",NYC,40.78333,-73.96667,Eastern,2026-12-16,0.07,wet,44.0,37.0,Chance Rain Showers,2026-12-16T13:51Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+OKC,"Oklahoma City, Will Rogers World Airport",OKC,35.38861,-97.60028,Central,2026-12-16,0.0,dry,1.0,0.0,Sunny,2026-12-16T13:52Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+ORL,Orlando International Airport,MCO,28.41826,-81.32413,Eastern,2026-12-16,0.0,dry,0.0,0.0,Mostly Sunny,2026-12-16T13:53Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+PHIL,"Philadelphia, Philadelphia International Airport",PHL,39.87327,-75.22678,Eastern,2026-12-16,0.03,wet,48.0,45.0,Chance Rain Showers,2026-12-16T14:06Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+PIT,Pittsburgh International Airport,PIT,40.4846,-80.21447,Eastern,2026-12-16,0.04,wet,6.0,6.0,Mostly Cloudy,2026-12-16T13:51Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+PVD,Rhode Island TF Green International Airport,PVD,41.72233,-71.42772,Eastern,2026-12-16,0.13,wet,41.0,31.0,Chance Light Rain,2026-12-16T13:51Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+SAN,San Diego International Airport,SAN,32.73361,-117.18306,Pacific,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T13:51Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+SATX,"San Antonio, San Antonio International Airport",SAT,29.53278,-98.46361,Central,2026-12-16,0.0,dry,0.0,0.0,Sunny,2026-12-16T13:51Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+SDF,Louisville Muhammad Ali International Airport,SDF,38.17406,-85.7365,Eastern,2026-12-16,0.0,trace,0.0,0.0,Sunny,2026-12-16T13:56Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+SEA,"Seattle, Seattle-Tacoma International Airport",SEA,47.44472,-122.31361,Pacific,2026-12-16,0.0,dry,98.0,5.0,Cloudy,2026-12-16T13:53Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+SFO,"San Francisco, San Francisco International Airport",SFO,37.61961,-122.36558,Pacific,2026-12-16,0.0,dry,0.0,0.0,Mostly Sunny,2026-12-16T13:56Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+SGF,Springfield-Branson National Airport,SGF,37.23972,-93.38972,Central,2026-12-16,0.0,dry,61.0,0.0,Sunny,2026-12-16T13:52Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+STL,St. Louis Lambert International Airport,STL,38.7525,-90.37361,Central,2026-12-16,0.0,dry,25.0,0.0,Sunny,2026-12-16T13:51Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+TPA,"Tampa, Tampa International Airport",TPA,27.96139,-82.54028,Eastern,2026-12-16,0.0,dry,0.0,0.0,Mostly Sunny,2026-12-16T13:53Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+TTN,Trenton-Mercer Airport,TTN,40.27639,-74.81639,Eastern,2026-12-16,0.08,wet,50.0,48.0,Chance Rain Showers,2026-12-16T13:53Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
+WPB,President Donald J. Trump International Airport,DJT,26.6851,-80.09919,Eastern,2026-12-16,0.38,wet,4.0,4.0,Mostly Cloudy,2026-12-16T13:53Z,2026-12-16T14:10:55Z,2026-12-16T14:35Z
