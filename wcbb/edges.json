@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-15",
- "updated_utc": "2026-12-15T23:50:14Z",
+ "updated_utc": "2026-12-16T00:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC15WCUCLEM",
@@ -133,10 +133,7 @@
    "model_home": 0.306,
    "away_ticker": "KXNCAAWBGAME-26DEC15USTBGSU-UST",
    "home_ticker": "KXNCAAWBGAME-26DEC15USTBGSU-BGSU",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC15CCSUMAN",
@@ -169,10 +166,7 @@
    "model_home": 0.085,
    "away_ticker": "KXNCAAWBGAME-26DEC15UICNIU-UIC",
    "home_ticker": "KXNCAAWBGAME-26DEC15UICNIU-NIU",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC15LONGUSF",
@@ -222,10 +216,7 @@
    "model_home": 0.808,
    "away_ticker": "KXNCAAWBGAME-26DEC15JVSTWICH-JVST",
    "home_ticker": "KXNCAAWBGAME-26DEC15JVSTWICH-WICH",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC15CARKARK",
