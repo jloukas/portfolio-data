@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-16",
- "updated_utc": "2026-12-17T01:50:15Z",
+ "updated_utc": "2026-12-17T02:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC16WINCHAR",
@@ -384,10 +384,7 @@
    "model_home": 0.352,
    "away_ticker": "KXNCAAWBGAME-26DEC16UNLVWSU-UNLV",
    "home_ticker": "KXNCAAWBGAME-26DEC16UNLVWSU-WSU",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   }
  ]
 }
