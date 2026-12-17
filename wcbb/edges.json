@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-17",
- "updated_utc": "2026-12-17T15:50:15Z",
+ "updated_utc": "2026-12-17T16:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC17CAMPECU",
@@ -57,7 +57,10 @@
    "model_home": 0.799,
    "away_ticker": "KXNCAAWBGAME-26DEC17SHSUTXAM-SHSU",
    "home_ticker": "KXNCAAWBGAME-26DEC17SHSUTXAM-TXAM",
-   "bet": null
+   "bet": {
+    "team": "away",
+    "status": "filled"
+   }
   },
   {
    "event": "KXNCAAWBGAME-26DEC17JACUGA",
