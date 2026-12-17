@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-17",
- "updated_utc": "2026-12-17T10:50:05Z",
+ "updated_utc": "2026-12-17T11:50:13Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC17CAMPECU",
@@ -133,7 +133,10 @@
    "model_home": 0.323,
    "away_ticker": "KXNCAAWBGAME-26DEC17ALSTSCST-ALST",
    "home_ticker": "KXNCAAWBGAME-26DEC17ALSTSCST-SCST",
-   "bet": null
+   "bet": {
+    "team": "home",
+    "status": "resting"
+   }
   },
   {
    "event": "KXNCAAWBGAME-26DEC17DAVGTWN",
