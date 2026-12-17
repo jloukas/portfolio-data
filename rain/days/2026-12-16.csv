@@ -1,8 +1,6 @@
 city,name,station,lat,lon,zone,day,rain_so_far_in,so_far,max_pop_rest_of_day,pop_next_hour,next_hour_text,obs_latest_utc,forecast_fetched_utc,updated_utc
-ABQ,"Albuquerque, Albuquerque International Airport",ABQ,35.04167,-106.61472,Mountain,2026-12-16,0.0,dry,0.0,0.0,Clear,2026-12-17T05:52Z,2026-12-17T06:14:33Z,2026-12-17T06:35Z
-DEN,"Denver, Denver International Airport",DEN,39.84658,-104.65622,Mountain,2026-12-16,0.0,dry,0.0,0.0,Clear,2026-12-17T05:53Z,2026-12-17T06:14:33Z,2026-12-17T06:35Z
-LAX,"Los Angeles, Los Angeles International Airport",LAX,33.93806,-118.38889,Pacific,2026-12-16,0.0,dry,0.0,0.0,Clear,2026-12-17T05:53Z,2026-12-17T06:14:33Z,2026-12-17T06:35Z
-LV,Harry Reid International Airport,LAS,36.07188,-115.1634,Pacific,2026-12-16,0.0,dry,0.0,0.0,Mostly Clear,2026-12-17T05:56Z,2026-12-17T06:14:33Z,2026-12-17T06:35Z
-SAN,San Diego International Airport,SAN,32.73361,-117.18306,Pacific,2026-12-16,0.0,dry,0.0,0.0,Mostly Clear,2026-12-17T05:51Z,2026-12-17T06:14:33Z,2026-12-17T06:35Z
-SEA,"Seattle, Seattle-Tacoma International Airport",SEA,47.44472,-122.31361,Pacific,2026-12-16,0.33,wet,26.0,26.0,Chance Light Rain,2026-12-17T05:53Z,2026-12-17T06:14:33Z,2026-12-17T06:35Z
-SFO,"San Francisco, San Francisco International Airport",SFO,37.61961,-122.36558,Pacific,2026-12-16,0.0,dry,0.0,0.0,Mostly Clear,2026-12-17T05:56Z,2026-12-17T06:14:33Z,2026-12-17T06:35Z
+LAX,"Los Angeles, Los Angeles International Airport",LAX,33.93806,-118.38889,Pacific,2026-12-16,0.0,dry,0.0,0.0,Clear,2026-12-17T06:53Z,2026-12-17T06:44:58Z,2026-12-17T07:35Z
+LV,Harry Reid International Airport,LAS,36.07188,-115.1634,Pacific,2026-12-16,0.0,dry,0.0,0.0,Partly Cloudy,2026-12-17T06:56Z,2026-12-17T06:44:58Z,2026-12-17T07:35Z
+SAN,San Diego International Airport,SAN,32.73361,-117.18306,Pacific,2026-12-16,0.0,dry,0.0,0.0,Mostly Clear,2026-12-17T06:51Z,2026-12-17T06:44:58Z,2026-12-17T07:35Z
+SEA,"Seattle, Seattle-Tacoma International Airport",SEA,47.44472,-122.31361,Pacific,2026-12-16,0.33,wet,8.0,8.0,Mostly Cloudy,2026-12-17T06:53Z,2026-12-17T06:44:58Z,2026-12-17T07:35Z
+SFO,"San Francisco, San Francisco International Airport",SFO,37.61961,-122.36558,Pacific,2026-12-16,0.0,dry,0.0,0.0,Mostly Clear,2026-12-17T06:56Z,2026-12-17T06:44:58Z,2026-12-17T07:35Z
