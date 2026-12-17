@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-17",
- "updated_utc": "2026-12-17T06:50:03Z",
+ "updated_utc": "2026-12-17T08:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC17CAMPECU",
@@ -12,8 +12,8 @@
    "away_ticker": "KXNCAAWBGAME-26DEC17CAMPECU-CAMP",
    "home_ticker": "KXNCAAWBGAME-26DEC17CAMPECU-ECU",
    "bet": {
-    "team": "home",
-    "status": "resting"
+    "team": "away",
+    "status": "filled"
    }
   },
   {
@@ -37,10 +37,7 @@
    "model_home": 0.976,
    "away_ticker": "KXNCAAWBGAME-26DEC17EIUDEP-EIU",
    "home_ticker": "KXNCAAWBGAME-26DEC17EIUDEP-DEP",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC17DSUWIS",
@@ -60,10 +57,7 @@
    "model_home": 0.802,
    "away_ticker": "KXNCAAWBGAME-26DEC17SHSUTXAM-SHSU",
    "home_ticker": "KXNCAAWBGAME-26DEC17SHSUTXAM-TXAM",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC17JACUGA",
@@ -117,8 +111,8 @@
    "away_ticker": "KXNCAAWBGAME-26DEC17NCSTFSU-NCST",
    "home_ticker": "KXNCAAWBGAME-26DEC17NCSTFSU-FSU",
    "bet": {
-    "team": "home",
-    "status": "resting"
+    "team": "away",
+    "status": "filled"
    }
   },
   {
@@ -129,10 +123,7 @@
    "model_home": 0.862,
    "away_ticker": "KXNCAAWBGAME-26DEC17GTUNC-GT",
    "home_ticker": "KXNCAAWBGAME-26DEC17GTUNC-UNC",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC17ALSTSCST",
@@ -142,10 +133,7 @@
    "model_home": 0.317,
    "away_ticker": "KXNCAAWBGAME-26DEC17ALSTSCST-ALST",
    "home_ticker": "KXNCAAWBGAME-26DEC17ALSTSCST-SCST",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC17DAVGTWN",
@@ -155,10 +143,7 @@
    "model_home": 0.535,
    "away_ticker": "KXNCAAWBGAME-26DEC17DAVGTWN-DAV",
    "home_ticker": "KXNCAAWBGAME-26DEC17DAVGTWN-GTWN",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC17NKULOU",
@@ -201,10 +186,7 @@
    "model_home": 0.78,
    "away_ticker": "KXNCAAWBGAME-26DEC17MCNSETAM-MCNS",
    "home_ticker": "KXNCAAWBGAME-26DEC17MCNSETAM-ETAM",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC17JVSTMIZZ",
@@ -225,8 +207,8 @@
    "away_ticker": "KXNCAAWBGAME-26DEC17LAMUTRGV-LAM",
    "home_ticker": "KXNCAAWBGAME-26DEC17LAMUTRGV-UTRGV",
    "bet": {
-    "team": "away",
-    "status": "resting"
+    "team": "home",
+    "status": "filled"
    }
   },
   {
@@ -263,10 +245,7 @@
    "model_home": 0.478,
    "away_ticker": "KXNCAAWBGAME-26DEC17UCDUVU-UCD",
    "home_ticker": "KXNCAAWBGAME-26DEC17UCDUVU-UVU",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC17NMSUUCRV",
@@ -276,10 +255,7 @@
    "model_home": 0.167,
    "away_ticker": "KXNCAAWBGAME-26DEC17NMSUUCRV-NMSU",
    "home_ticker": "KXNCAAWBGAME-26DEC17NMSUUCRV-UCRV",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC17ASUSTAN",
