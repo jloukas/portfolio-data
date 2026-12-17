@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-16",
- "updated_utc": "2026-12-17T00:50:15Z",
+ "updated_utc": "2026-12-17T01:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC16WINCHAR",
@@ -116,6 +116,19 @@
    }
   },
   {
+   "event": "KXNCAAWBGAME-26DEC16PORTORE",
+   "away": "Portland",
+   "home": "Oregon",
+   "tip_utc": "2026-12-16T23:00:00Z",
+   "model_home": 0.863,
+   "away_ticker": "KXNCAAWBGAME-26DEC16PORTORE-PORT",
+   "home_ticker": "KXNCAAWBGAME-26DEC16PORTORE-ORE",
+   "bet": {
+    "team": "away",
+    "status": "filled"
+   }
+  },
+  {
    "event": "KXNCAAWBGAME-26DEC16ELONPRE",
    "away": "Elon",
    "home": "Presbyterian",
@@ -139,6 +152,19 @@
    "bet": null
   },
   {
+   "event": "KXNCAAWBGAME-26DEC16UTSATXST",
+   "away": "UTSA",
+   "home": "Texas State",
+   "tip_utc": "2026-12-16T23:00:00Z",
+   "model_home": 0.642,
+   "away_ticker": "KXNCAAWBGAME-26DEC16UTSATXST-UTSA",
+   "home_ticker": "KXNCAAWBGAME-26DEC16UTSATXST-TXST",
+   "bet": {
+    "team": "home",
+    "status": "filled"
+   }
+  },
+  {
    "event": "KXNCAAWBGAME-26DEC16UNCAWAKE",
    "away": "UNC Asheville",
    "home": "Wake Forest",
@@ -157,19 +183,6 @@
    "away_ticker": "KXNCAAWBGAME-26DEC16MOHOSU-MOH",
    "home_ticker": "KXNCAAWBGAME-26DEC16MOHOSU-OSU",
    "bet": null
-  },
-  {
-   "event": "KXNCAAWBGAME-26DEC16UTSATXST",
-   "away": "UTSA",
-   "home": "Texas State",
-   "tip_utc": "2026-12-16T23:30:00Z",
-   "model_home": 0.642,
-   "away_ticker": "KXNCAAWBGAME-26DEC16UTSATXST-UTSA",
-   "home_ticker": "KXNCAAWBGAME-26DEC16UTSATXST-TXST",
-   "bet": {
-    "team": "home",
-    "status": "filled"
-   }
   },
   {
    "event": "KXNCAAWBGAME-26DEC16ALCNALA",
@@ -335,10 +348,7 @@
    "model_home": 0.954,
    "away_ticker": "KXNCAAWBGAME-26DEC16OAKARIZ-OAK",
    "home_ticker": "KXNCAAWBGAME-26DEC16OAKARIZ-ARIZ",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC16OHIOSLU",
@@ -363,19 +373,6 @@
    "home_ticker": "KXNCAAWBGAME-26DEC16USUIDHO-IDHO",
    "bet": {
     "team": "home",
-    "status": "filled"
-   }
-  },
-  {
-   "event": "KXNCAAWBGAME-26DEC16PORTORE",
-   "away": "Portland",
-   "home": "Oregon",
-   "tip_utc": "2026-12-17T02:00:00Z",
-   "model_home": 0.863,
-   "away_ticker": "KXNCAAWBGAME-26DEC16PORTORE-PORT",
-   "home_ticker": "KXNCAAWBGAME-26DEC16PORTORE-ORE",
-   "bet": {
-    "team": "away",
     "status": "filled"
    }
   },
