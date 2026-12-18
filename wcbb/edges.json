@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-18",
- "updated_utc": "2026-12-18T06:50:15Z",
+ "updated_utc": "2026-12-18T08:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC18CHSEWU",
@@ -53,7 +53,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC18GWNW-NW",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
