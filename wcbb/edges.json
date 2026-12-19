@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-19",
- "updated_utc": "2026-12-19T18:50:09Z",
+ "updated_utc": "2026-12-19T19:50:13Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC19BALLSF",
@@ -187,10 +187,7 @@
    "model_home": 0.587,
    "away_ticker": "KXNCAAWBGAME-26DEC19UNFFAU-UNF",
    "home_ticker": "KXNCAAWBGAME-26DEC19UNFFAU-FAU",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC19ARSTGASO",
@@ -236,10 +233,7 @@
    "model_home": 0.229,
    "away_ticker": "KXNCAAWBGAME-26DEC19UCSDLAS-UCSD",
    "home_ticker": "KXNCAAWBGAME-26DEC19UCSDLAS-LAS",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC19WINMER",
@@ -318,10 +312,7 @@
    "model_home": 0.402,
    "away_ticker": "KXNCAAWBGAME-26DEC19CANRID-CAN",
    "home_ticker": "KXNCAAWBGAME-26DEC19CANRID-RID",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC19ORUTXSO",
@@ -344,10 +335,7 @@
    "model_home": 0.584,
    "away_ticker": "KXNCAAWBGAME-26DEC19SBONALBY-SBON",
    "home_ticker": "KXNCAAWBGAME-26DEC19SBONALBY-ALBY",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC19UCSBUTEP",
@@ -367,10 +355,7 @@
    "model_home": 0.395,
    "away_ticker": "KXNCAAWBGAME-26DEC19USDUSU-USD",
    "home_ticker": "KXNCAAWBGAME-26DEC19USDUSU-USU",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC19WAKEVT",
@@ -478,7 +463,10 @@
    "model_home": 0.369,
    "away_ticker": "KXNCAAWBGAME-26DEC19FGCUUTA-FGCU",
    "home_ticker": "KXNCAAWBGAME-26DEC19FGCUUTA-UTA",
-   "bet": null
+   "bet": {
+    "team": "home",
+    "status": "filled"
+   }
   },
   {
    "event": "KXNCAAWBGAME-26DEC19SFAUTRGV",
@@ -635,7 +623,10 @@
    "model_home": 0.302,
    "away_ticker": "KXNCAAWBGAME-26DEC19DUKETEX-TEX",
    "home_ticker": "KXNCAAWBGAME-26DEC19DUKETEX-DUKE",
-   "bet": null
+   "bet": {
+    "team": "home",
+    "status": "resting"
+   }
   },
   {
    "event": "KXNCAAWBGAME-26DEC19FAIRMAN",
@@ -656,7 +647,7 @@
    "away_ticker": "KXNCAAWBGAME-26DEC19SIEMRMK-SIE",
    "home_ticker": "KXNCAAWBGAME-26DEC19SIEMRMK-MRMK",
    "bet": {
-    "team": "away",
+    "team": "home",
     "status": "resting"
    }
   },
