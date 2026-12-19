@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-19",
- "updated_utc": "2026-12-19T12:50:05Z",
+ "updated_utc": "2026-12-19T13:50:03Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC19BALLSF",
@@ -348,7 +348,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC19ORUTXSO-TXSO",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
@@ -417,7 +417,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC19KENNWCU-WCU",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
