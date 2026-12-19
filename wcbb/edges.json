@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-19",
- "updated_utc": "2026-12-19T11:50:15Z",
+ "updated_utc": "2026-12-19T12:50:05Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC19BALLSF",
@@ -302,7 +302,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC19USMODU-ODU",
    "bet": {
     "team": "away",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
