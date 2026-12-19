@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-19",
- "updated_utc": "2026-12-19T06:50:06Z",
+ "updated_utc": "2026-12-19T07:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC19BALLSF",
@@ -427,7 +427,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC19EKYLIP-LIP",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
