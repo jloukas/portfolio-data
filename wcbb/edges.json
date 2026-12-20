@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-20",
- "updated_utc": "2026-12-20T16:50:01Z",
+ "updated_utc": "2026-12-20T17:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC20CLEVEWU",
@@ -137,10 +137,7 @@
    "model_home": 0.922,
    "away_ticker": "KXNCAAWBGAME-26DEC20HCJOES-HC",
    "home_ticker": "KXNCAAWBGAME-26DEC20HCJOES-JOES",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC20NEOMWIS",
@@ -254,7 +251,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC20WMLMD-LMD",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
