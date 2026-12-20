@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-20",
- "updated_utc": "2026-12-20T18:50:02Z",
+ "updated_utc": "2026-12-20T19:50:05Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC20CLEVEWU",
@@ -299,10 +299,7 @@
    "model_home": 0.379,
    "away_ticker": "KXNCAAWBGAME-26DEC20AFACSF-AFA",
    "home_ticker": "KXNCAAWBGAME-26DEC20AFACSF-CSF",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC20CHARETSU",
@@ -312,10 +309,7 @@
    "model_home": 0.619,
    "away_ticker": "KXNCAAWBGAME-26DEC20CHARETSU-CHAR",
    "home_ticker": "KXNCAAWBGAME-26DEC20CHARETSU-ETSU",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC20KENTFAU",
@@ -338,10 +332,7 @@
    "model_home": 0.7,
    "away_ticker": "KXNCAAWBGAME-26DEC20XAVGTWN-XAV",
    "home_ticker": "KXNCAAWBGAME-26DEC20XAVGTWN-GTWN",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC20PREJVST",
@@ -351,10 +342,7 @@
    "model_home": 0.881,
    "away_ticker": "KXNCAAWBGAME-26DEC20PREJVST-PRE",
    "home_ticker": "KXNCAAWBGAME-26DEC20PREJVST-JVST",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC20WSULIB",
@@ -387,10 +375,7 @@
    "model_home": 0.916,
    "away_ticker": "KXNCAAWBGAME-26DEC20LCHIUSI-LCHI",
    "home_ticker": "KXNCAAWBGAME-26DEC20LCHIUSI-USI",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC20LONGSTET",
@@ -453,10 +438,7 @@
    "model_home": 0.715,
    "away_ticker": "KXNCAAWBGAME-26DEC20TULNTXST-TXST",
    "home_ticker": "KXNCAAWBGAME-26DEC20TULNTXST-TULN",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC20CREIDEP",
