@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-19",
- "updated_utc": "2026-12-20T00:50:25Z",
+ "updated_utc": "2026-12-20T03:50:30Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC19BALLSF",
@@ -661,10 +661,7 @@
    "model_home": 0.231,
    "away_ticker": "KXNCAAWBGAME-26DEC19BALLORST-ORST",
    "home_ticker": "KXNCAAWBGAME-26DEC19BALLORST-BALL",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC19NDUSC",
