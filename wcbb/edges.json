@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-20",
- "updated_utc": "2026-12-20T19:50:05Z",
+ "updated_utc": "2026-12-20T20:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC20CLEVEWU",
@@ -249,6 +249,19 @@
    }
   },
   {
+   "event": "KXNCAAWBGAME-26DEC20CORMONM",
+   "away": "Cornell",
+   "home": "Monmouth",
+   "tip_utc": "2026-12-20T18:00:00Z",
+   "model_home": 0.894,
+   "away_ticker": "KXNCAAWBGAME-26DEC20CORMONM-COR",
+   "home_ticker": "KXNCAAWBGAME-26DEC20CORMONM-MONM",
+   "bet": {
+    "team": "away",
+    "status": "filled"
+   }
+  },
+  {
    "event": "KXNCAAWBGAME-26DEC20VILLPROV",
    "away": "Villanova",
    "home": "Providence",
@@ -353,19 +366,6 @@
    "away_ticker": "KXNCAAWBGAME-26DEC20WSULIB-WSU",
    "home_ticker": "KXNCAAWBGAME-26DEC20WSULIB-LIB",
    "bet": null
-  },
-  {
-   "event": "KXNCAAWBGAME-26DEC20CORMONM",
-   "away": "Cornell",
-   "home": "Monmouth",
-   "tip_utc": "2026-12-20T19:00:00Z",
-   "model_home": 0.894,
-   "away_ticker": "KXNCAAWBGAME-26DEC20CORMONM-COR",
-   "home_ticker": "KXNCAAWBGAME-26DEC20CORMONM-MONM",
-   "bet": {
-    "team": "away",
-    "status": "filled"
-   }
   },
   {
    "event": "KXNCAAWBGAME-26DEC20LCHIUSI",
@@ -481,10 +481,7 @@
    "model_home": 0.252,
    "away_ticker": "KXNCAAWBGAME-26DEC20OKSTKU-OKST",
    "home_ticker": "KXNCAAWBGAME-26DEC20OKSTKU-KU",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC20SJUMARQ",
@@ -494,10 +491,7 @@
    "model_home": 0.249,
    "away_ticker": "KXNCAAWBGAME-26DEC20SJUMARQ-SJU",
    "home_ticker": "KXNCAAWBGAME-26DEC20SJUMARQ-MARQ",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC20BRADMURR",
@@ -547,10 +541,7 @@
    "model_home": 0.942,
    "away_ticker": "KXNCAAWBGAME-26DEC20INSTUIC-INST",
    "home_ticker": "KXNCAAWBGAME-26DEC20INSTUIC-UIC",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC20UKUVA",
@@ -697,7 +688,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC20PEAYMIZZ-MIZZ",
    "bet": {
     "team": "away",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
