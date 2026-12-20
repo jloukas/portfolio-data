@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-20",
- "updated_utc": "2026-12-20T10:50:15Z",
+ "updated_utc": "2026-12-20T11:50:30Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC20CLEVEWU",
@@ -125,7 +125,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC20DUQPITT-PITT",
    "bet": {
     "team": "away",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
