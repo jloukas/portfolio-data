@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-20",
- "updated_utc": "2026-12-20T21:50:05Z",
+ "updated_utc": "2026-12-20T22:50:05Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC20CLEVEWU",
@@ -708,7 +708,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC20TLSAMTU-TLSA",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
