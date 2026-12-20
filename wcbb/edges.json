@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-20",
- "updated_utc": "2026-12-20T11:50:30Z",
+ "updated_utc": "2026-12-20T12:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC20CLEVEWU",
@@ -312,7 +312,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC20TEMMISS-MISS",
    "bet": {
     "team": "away",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
@@ -486,7 +486,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC20CREIDEP-DEP",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
@@ -654,7 +654,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC20UTSASMU-SMU",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
