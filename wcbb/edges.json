@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-21",
- "updated_utc": "2026-12-21T15:50:15Z",
+ "updated_utc": "2026-12-21T16:50:12Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC21DSUHOF",
@@ -47,10 +47,7 @@
    "model_home": 0.512,
    "away_ticker": "KXNCAAWBGAME-26DEC21NDSUTEM-NDSU",
    "home_ticker": "KXNCAAWBGAME-26DEC21NDSUTEM-TEM",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC21SPCSHU",
@@ -60,7 +57,10 @@
    "model_home": 0.874,
    "away_ticker": "KXNCAAWBGAME-26DEC21SPCSHU-SPC",
    "home_ticker": "KXNCAAWBGAME-26DEC21SPCSHU-SHU",
-   "bet": null
+   "bet": {
+    "team": "home",
+    "status": "resting"
+   }
   },
   {
    "event": "KXNCAAWBGAME-26DEC21TOWSSTET",
@@ -70,10 +70,7 @@
    "model_home": 0.218,
    "away_ticker": "KXNCAAWBGAME-26DEC21TOWSSTET-TOWS",
    "home_ticker": "KXNCAAWBGAME-26DEC21TOWSSTET-STET",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC21WINECU",
