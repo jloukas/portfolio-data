@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-21",
- "updated_utc": "2026-12-21T19:50:21Z",
+ "updated_utc": "2026-12-21T20:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC21DSUHOF",
@@ -70,16 +70,6 @@
    "bet": null
   },
   {
-   "event": "KXNCAAWBGAME-26DEC21WINECU",
-   "away": "Winthrop",
-   "home": "East Carolina",
-   "tip_utc": "2026-12-21T17:00:00Z",
-   "model_home": 0.691,
-   "away_ticker": "KXNCAAWBGAME-26DEC21WINECU-WIN",
-   "home_ticker": "KXNCAAWBGAME-26DEC21WINECU-ECU",
-   "bet": null
-  },
-  {
    "event": "KXNCAAWBGAME-26DEC21DETMICH",
    "away": "Detroit Mercy",
    "home": "Michigan",
@@ -107,10 +97,7 @@
    "model_home": 0.77,
    "away_ticker": "KXNCAAWBGAME-26DEC21FGCUAC-FGCU",
    "home_ticker": "KXNCAAWBGAME-26DEC21FGCUAC-AC",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC21BUFFDREX",
@@ -120,10 +107,17 @@
    "model_home": 0.924,
    "away_ticker": "KXNCAAWBGAME-26DEC21BUFFDREX-BUFF",
    "home_ticker": "KXNCAAWBGAME-26DEC21BUFFDREX-DREX",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
+  },
+  {
+   "event": "KXNCAAWBGAME-26DEC21WINECU",
+   "away": "Winthrop",
+   "home": "East Carolina",
+   "tip_utc": "2026-12-21T18:00:00Z",
+   "model_home": 0.691,
+   "away_ticker": "KXNCAAWBGAME-26DEC21WINECU-WIN",
+   "home_ticker": "KXNCAAWBGAME-26DEC21WINECU-ECU",
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC21MEGW",
@@ -317,10 +311,7 @@
    "model_home": 0.352,
    "away_ticker": "KXNCAAWBGAME-26DEC21MTSTSCU-MTST",
    "home_ticker": "KXNCAAWBGAME-26DEC21MTSTSCU-SCU",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC21SDSUSLU",
@@ -330,10 +321,7 @@
    "model_home": 0.258,
    "away_ticker": "KXNCAAWBGAME-26DEC21SDSUSLU-SDSU",
    "home_ticker": "KXNCAAWBGAME-26DEC21SDSUSLU-SLU",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC21NORFUNC",
@@ -353,7 +341,10 @@
    "model_home": 0.886,
    "away_ticker": "KXNCAAWBGAME-26DEC21NIAGRID-NIAG",
    "home_ticker": "KXNCAAWBGAME-26DEC21NIAGRID-RID",
-   "bet": null
+   "bet": {
+    "team": "home",
+    "status": "resting"
+   }
   },
   {
    "event": "KXNCAAWBGAME-26DEC21SJSUUSD",
