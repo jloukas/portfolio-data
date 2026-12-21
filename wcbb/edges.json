@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-21",
- "updated_utc": "2026-12-21T22:50:06Z",
+ "updated_utc": "2026-12-21T23:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC21DSUHOF",
@@ -298,16 +298,6 @@
    }
   },
   {
-   "event": "KXNCAAWBGAME-26DEC21MTSTSCU",
-   "away": "Montana State",
-   "home": "Santa Clara",
-   "tip_utc": "2026-12-21T20:00:00Z",
-   "model_home": 0.352,
-   "away_ticker": "KXNCAAWBGAME-26DEC21MTSTSCU-MTST",
-   "home_ticker": "KXNCAAWBGAME-26DEC21MTSTSCU-SCU",
-   "bet": null
-  },
-  {
    "event": "KXNCAAWBGAME-26DEC21SDSUSLU",
    "away": "San Diego State",
    "home": "Saint Louis",
@@ -335,10 +325,7 @@
    "model_home": 0.886,
    "away_ticker": "KXNCAAWBGAME-26DEC21NIAGRID-NIAG",
    "home_ticker": "KXNCAAWBGAME-26DEC21NIAGRID-RID",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC21SJSUUSD",
@@ -375,6 +362,16 @@
     "team": "home",
     "status": "filled"
    }
+  },
+  {
+   "event": "KXNCAAWBGAME-26DEC21MTSTSCU",
+   "away": "Montana State",
+   "home": "Santa Clara",
+   "tip_utc": "2026-12-21T22:00:00Z",
+   "model_home": 0.352,
+   "away_ticker": "KXNCAAWBGAME-26DEC21MTSTSCU-MTST",
+   "home_ticker": "KXNCAAWBGAME-26DEC21MTSTSCU-SCU",
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC21BRWNBRY",
