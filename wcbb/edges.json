@@ -1,28 +1,8 @@
 {
  "format": 1,
  "date": "2026-12-21",
- "updated_utc": "2026-12-21T10:50:15Z",
+ "updated_utc": "2026-12-21T13:50:30Z",
  "games": [
-  {
-   "event": "KXNCAAWBGAME-26DEC21HCWSU",
-   "away": "Washington State",
-   "home": "Holy Cross",
-   "tip_utc": "2026-12-21T05:00:00Z",
-   "model_home": 0.28,
-   "away_ticker": "KXNCAAWBGAME-26DEC21HCWSU-WSU",
-   "home_ticker": "KXNCAAWBGAME-26DEC21HCWSU-HC",
-   "bet": null
-  },
-  {
-   "event": "KXNCAAWBGAME-26DEC21JOESLIB",
-   "away": "Liberty",
-   "home": "Saint Joseph's",
-   "tip_utc": "2026-12-21T05:00:00Z",
-   "model_home": 0.762,
-   "away_ticker": "KXNCAAWBGAME-26DEC21JOESLIB-LIB",
-   "home_ticker": "KXNCAAWBGAME-26DEC21JOESLIB-JOES",
-   "bet": null
-  },
   {
    "event": "KXNCAAWBGAME-26DEC21DSUHOF",
    "away": "Delaware State",
@@ -31,6 +11,16 @@
    "model_home": 0.954,
    "away_ticker": "KXNCAAWBGAME-26DEC21DSUHOF-DSU",
    "home_ticker": "KXNCAAWBGAME-26DEC21DSUHOF-HOF",
+   "bet": null
+  },
+  {
+   "event": "KXNCAAWBGAME-26DEC21HCWSU",
+   "away": "Washington State",
+   "home": "Holy Cross",
+   "tip_utc": "2026-12-21T16:00:00Z",
+   "model_home": 0.28,
+   "away_ticker": "KXNCAAWBGAME-26DEC21HCWSU-WSU",
+   "home_ticker": "KXNCAAWBGAME-26DEC21HCWSU-HC",
    "bet": null
   },
   {
@@ -177,8 +167,18 @@
    "home_ticker": "KXNCAAWBGAME-26DEC21CANMSM-MSM",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
+  },
+  {
+   "event": "KXNCAAWBGAME-26DEC21JOESLIB",
+   "away": "Liberty",
+   "home": "Saint Joseph's",
+   "tip_utc": "2026-12-21T18:00:00Z",
+   "model_home": 0.762,
+   "away_ticker": "KXNCAAWBGAME-26DEC21JOESLIB-LIB",
+   "home_ticker": "KXNCAAWBGAME-26DEC21JOESLIB-JOES",
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC21LMCSBON",
