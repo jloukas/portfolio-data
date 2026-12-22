@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-22",
- "updated_utc": "2026-12-22T11:50:07Z",
+ "updated_utc": "2026-12-22T14:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC22MASSLNE",
@@ -212,10 +212,7 @@
    "model_home": 0.793,
    "away_ticker": "KXNCAAWBGAME-26DEC22PEAYMOSU-PEAY",
    "home_ticker": "KXNCAAWBGAME-26DEC22PEAYMOSU-MOSU",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC22SUUCAL",
