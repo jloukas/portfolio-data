@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-22",
- "updated_utc": "2026-12-22T16:50:12Z",
+ "updated_utc": "2026-12-22T17:50:05Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC22MASSLNE",
@@ -46,7 +46,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC22GASOJMU-JMU",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
@@ -59,7 +59,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC22AAMUMARQ-MARQ",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
@@ -85,7 +85,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC22WMUPUR-PUR",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
@@ -162,7 +162,10 @@
    "model_home": 0.974,
    "away_ticker": "KXNCAAWBGAME-26DEC22VALPUIC-VALP",
    "home_ticker": "KXNCAAWBGAME-26DEC22VALPUIC-UIC",
-   "bet": null
+   "bet": {
+    "team": "home",
+    "status": "resting"
+   }
   },
   {
    "event": "KXNCAAWBGAME-26DEC22WEBBUNCW",
@@ -172,7 +175,10 @@
    "model_home": 0.954,
    "away_ticker": "KXNCAAWBGAME-26DEC22WEBBUNCW-WEBB",
    "home_ticker": "KXNCAAWBGAME-26DEC22WEBBUNCW-UNCW",
-   "bet": null
+   "bet": {
+    "team": "home",
+    "status": "resting"
+   }
   },
   {
    "event": "KXNCAAWBGAME-26DEC22STONUVA",
