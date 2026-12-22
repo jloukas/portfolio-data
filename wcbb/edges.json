@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-22",
- "updated_utc": "2026-12-22T19:50:15Z",
+ "updated_utc": "2026-12-22T20:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC22MASSLNE",
@@ -149,10 +149,7 @@
    "model_home": 0.927,
    "away_ticker": "KXNCAAWBGAME-26DEC22OAKTOL-OAK",
    "home_ticker": "KXNCAAWBGAME-26DEC22OAKTOL-TOL",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC22VALPUIC",
@@ -175,10 +172,7 @@
    "model_home": 0.954,
    "away_ticker": "KXNCAAWBGAME-26DEC22WEBBUNCW-WEBB",
    "home_ticker": "KXNCAAWBGAME-26DEC22WEBBUNCW-UNCW",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC22STONUVA",
@@ -188,10 +182,7 @@
    "model_home": 0.935,
    "away_ticker": "KXNCAAWBGAME-26DEC22STONUVA-STON",
    "home_ticker": "KXNCAAWBGAME-26DEC22STONUVA-UVA",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC22FURWAKE",
@@ -213,7 +204,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC22BRADBEL-BEL",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
@@ -260,10 +251,7 @@
    "model_home": 0.717,
    "away_ticker": "KXNCAAWBGAME-26DEC22LINWUMKC-LINW",
    "home_ticker": "KXNCAAWBGAME-26DEC22LINWUMKC-UMKC",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC22UNTUNCO",
