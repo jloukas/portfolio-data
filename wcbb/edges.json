@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-23",
- "updated_utc": "2026-12-23T16:50:05Z",
+ "updated_utc": "2026-12-23T17:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC23PROVGTWN",
@@ -26,7 +26,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC23NORFHP-HP",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
@@ -63,7 +63,10 @@
    "model_home": 0.9,
    "away_ticker": "KXNCAAWBGAME-26DEC23IWSMU-IW",
    "home_ticker": "KXNCAAWBGAME-26DEC23IWSMU-SMU",
-   "bet": null
+   "bet": {
+    "team": "home",
+    "status": "resting"
+   }
   },
   {
    "event": "KXNCAAWBGAME-26DEC23CONNVILL",
@@ -73,7 +76,10 @@
    "model_home": 0.034,
    "away_ticker": "KXNCAAWBGAME-26DEC23CONNVILL-CONN",
    "home_ticker": "KXNCAAWBGAME-26DEC23CONNVILL-VILL",
-   "bet": null
+   "bet": {
+    "team": "away",
+    "status": "resting"
+   }
   }
  ]
 }
