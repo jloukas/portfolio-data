@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-23",
- "updated_utc": "2026-12-23T14:50:02Z",
+ "updated_utc": "2026-12-23T16:50:05Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC23PROVGTWN",
@@ -24,7 +24,10 @@
    "model_home": 0.88,
    "away_ticker": "KXNCAAWBGAME-26DEC23NORFHP-NORF",
    "home_ticker": "KXNCAAWBGAME-26DEC23NORFHP-HP",
-   "bet": null
+   "bet": {
+    "team": "home",
+    "status": "resting"
+   }
   },
   {
    "event": "KXNCAAWBGAME-26DEC23XAVHALL",
