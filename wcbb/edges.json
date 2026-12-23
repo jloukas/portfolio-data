@@ -1,14 +1,14 @@
 {
  "format": 1,
  "date": "2026-12-23",
- "updated_utc": "2026-12-23T06:50:15Z",
+ "updated_utc": "2026-12-23T10:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC23PROVGTWN",
    "away": "Providence",
    "home": "Georgetown",
    "tip_utc": "2026-12-23T17:00:00Z",
-   "model_home": 0.829,
+   "model_home": 0.831,
    "away_ticker": "KXNCAAWBGAME-26DEC23PROVGTWN-PROV",
    "home_ticker": "KXNCAAWBGAME-26DEC23PROVGTWN-GTWN",
    "bet": {
@@ -21,7 +21,7 @@
    "away": "Norfolk State",
    "home": "High Point",
    "tip_utc": "2026-12-23T17:00:00Z",
-   "model_home": 0.885,
+   "model_home": 0.88,
    "away_ticker": "KXNCAAWBGAME-26DEC23NORFHP-NORF",
    "home_ticker": "KXNCAAWBGAME-26DEC23NORFHP-HP",
    "bet": null
@@ -31,7 +31,7 @@
    "away": "Xavier",
    "home": "Seton Hall",
    "tip_utc": "2026-12-23T17:00:00Z",
-   "model_home": 0.763,
+   "model_home": 0.758,
    "away_ticker": "KXNCAAWBGAME-26DEC23XAVHALL-XAV",
    "home_ticker": "KXNCAAWBGAME-26DEC23XAVHALL-HALL",
    "bet": {
@@ -57,7 +57,7 @@
    "away": "Incarnate Word",
    "home": "SMU",
    "tip_utc": "2026-12-23T18:00:00Z",
-   "model_home": 0.901,
+   "model_home": 0.9,
    "away_ticker": "KXNCAAWBGAME-26DEC23IWSMU-IW",
    "home_ticker": "KXNCAAWBGAME-26DEC23IWSMU-SMU",
    "bet": null
