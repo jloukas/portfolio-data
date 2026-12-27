@@ -1,6 +1,27 @@
 {
  "format": 1,
- "date": "2026-12-26",
- "updated_utc": "2026-12-26T06:50:15Z",
- "games": []
+ "date": "2026-12-27",
+ "updated_utc": "2026-12-27T06:50:04Z",
+ "games": [
+  {
+   "event": "KXNCAAWBGAME-26DEC27ALCNLSU",
+   "away": "Alcorn State",
+   "home": "LSU",
+   "tip_utc": "2026-12-27T20:00:00Z",
+   "model_home": 0.997,
+   "away_ticker": "KXNCAAWBGAME-26DEC27ALCNLSU-ALCN",
+   "home_ticker": "KXNCAAWBGAME-26DEC27ALCNLSU-LSU",
+   "bet": null
+  },
+  {
+   "event": "KXNCAAWBGAME-26DEC27MVSUMISS",
+   "away": "Mississippi Valley State",
+   "home": "Ole Miss",
+   "tip_utc": "2026-12-27T20:00:00Z",
+   "model_home": 0.997,
+   "away_ticker": "KXNCAAWBGAME-26DEC27MVSUMISS-MVSU",
+   "home_ticker": "KXNCAAWBGAME-26DEC27MVSUMISS-MISS",
+   "bet": null
+  }
+ ]
 }
