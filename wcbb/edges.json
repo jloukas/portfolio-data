@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-28",
- "updated_utc": "2026-12-28T19:50:07Z",
+ "updated_utc": "2026-12-28T20:50:05Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC28FRESBGSU",
@@ -62,7 +62,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC28GASOUGA-UGA",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
