@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-28",
- "updated_utc": "2026-12-28T18:50:03Z",
+ "updated_utc": "2026-12-28T19:50:07Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC28FRESBGSU",
@@ -47,7 +47,10 @@
    "model_home": 0.812,
    "away_ticker": "KXNCAAWBGAME-26DEC28NJITDREX-NJIT",
    "home_ticker": "KXNCAAWBGAME-26DEC28NJITDREX-DREX",
-   "bet": null
+   "bet": {
+    "team": "home",
+    "status": "resting"
+   }
   },
   {
    "event": "KXNCAAWBGAME-26DEC28GASOUGA",
@@ -57,7 +60,10 @@
    "model_home": 0.976,
    "away_ticker": "KXNCAAWBGAME-26DEC28GASOUGA-GASO",
    "home_ticker": "KXNCAAWBGAME-26DEC28GASOUGA-UGA",
-   "bet": null
+   "bet": {
+    "team": "home",
+    "status": "resting"
+   }
   },
   {
    "event": "KXNCAAWBGAME-26DEC28KENTUK",
