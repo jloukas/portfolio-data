@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-28",
- "updated_utc": "2026-12-28T06:50:05Z",
+ "updated_utc": "2026-12-28T10:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC28FRESBGSU",
@@ -21,7 +21,7 @@
    "away": "Morgan State",
    "home": "Old Dominion",
    "tip_utc": "2026-12-28T19:00:00Z",
-   "model_home": 0.945,
+   "model_home": 0.944,
    "away_ticker": "KXNCAAWBGAME-26DEC28MORGODU-MORG",
    "home_ticker": "KXNCAAWBGAME-26DEC28MORGODU-ODU",
    "bet": null
@@ -81,7 +81,7 @@
    "away": "Stonehill",
    "home": "New Hampshire",
    "tip_utc": "2026-12-28T21:00:00Z",
-   "model_home": 0.88,
+   "model_home": 0.879,
    "away_ticker": "KXNCAAWBGAME-26DEC28STNHUNH-STNH",
    "home_ticker": "KXNCAAWBGAME-26DEC28STNHUNH-UNH",
    "bet": {
@@ -117,7 +117,7 @@
    "away": "Syracuse",
    "home": "Duke",
    "tip_utc": "2026-12-28T23:00:00Z",
-   "model_home": 0.951,
+   "model_home": 0.949,
    "away_ticker": "KXNCAAWBGAME-26DEC28SYRDUKE-SYR",
    "home_ticker": "KXNCAAWBGAME-26DEC28SYRDUKE-DUKE",
    "bet": {
@@ -180,7 +180,7 @@
    "away": "UT Arlington",
    "home": "West Florida",
    "tip_utc": "2026-12-29T00:00:00Z",
-   "model_home": 0.197,
+   "model_home": 0.198,
    "away_ticker": "KXNCAAWBGAME-26DEC28UTAWFLA-UTA",
    "home_ticker": "KXNCAAWBGAME-26DEC28UTAWFLA-WFLA",
    "bet": {
