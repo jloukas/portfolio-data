@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-29",
- "updated_utc": "2026-12-29T20:50:07Z",
+ "updated_utc": "2026-12-29T21:50:05Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC29IOWAILL",
@@ -17,6 +17,19 @@
    }
   },
   {
+   "event": "KXNCAAWBGAME-26DEC29HOWCHS",
+   "away": "Howard",
+   "home": "Chicago State",
+   "tip_utc": "2026-12-29T19:00:00Z",
+   "model_home": 0.027,
+   "away_ticker": "KXNCAAWBGAME-26DEC29HOWCHS-HOW",
+   "home_ticker": "KXNCAAWBGAME-26DEC29HOWCHS-CHS",
+   "bet": {
+    "team": "away",
+    "status": "filled"
+   }
+  },
+  {
    "event": "KXNCAAWBGAME-26DEC29MSMMRST",
    "away": "Mount St. Mary's",
    "home": "Marist",
@@ -24,10 +37,7 @@
    "model_home": 0.832,
    "away_ticker": "KXNCAAWBGAME-26DEC29MSMMRST-MSM",
    "home_ticker": "KXNCAAWBGAME-26DEC29MSMMRST-MRST",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC29CARKSTET",
@@ -37,23 +47,7 @@
    "model_home": 0.209,
    "away_ticker": "KXNCAAWBGAME-26DEC29CARKSTET-CARK",
    "home_ticker": "KXNCAAWBGAME-26DEC29CARKSTET-STET",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
-  },
-  {
-   "event": "KXNCAAWBGAME-26DEC29HOWCHS",
-   "away": "Howard",
-   "home": "Chicago State",
-   "tip_utc": "2026-12-29T20:00:00Z",
-   "model_home": 0.027,
-   "away_ticker": "KXNCAAWBGAME-26DEC29HOWCHS-HOW",
-   "home_ticker": "KXNCAAWBGAME-26DEC29HOWCHS-CHS",
-   "bet": {
-    "team": "away",
-    "status": "filled"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC29UMESTOWS",
