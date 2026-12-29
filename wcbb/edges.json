@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-29",
- "updated_utc": "2026-12-29T22:50:15Z",
+ "updated_utc": "2026-12-29T23:50:05Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC29IOWAILL",
@@ -93,10 +93,7 @@
    "model_home": 0.501,
    "away_ticker": "KXNCAAWBGAME-26DEC29CORBUFF-COR",
    "home_ticker": "KXNCAAWBGAME-26DEC29CORBUFF-BUFF",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC29SAMCHAT",
@@ -158,10 +155,7 @@
    "model_home": 0.598,
    "away_ticker": "KXNCAAWBGAME-26DEC29MANSPC-MAN",
    "home_ticker": "KXNCAAWBGAME-26DEC29MANSPC-SPC",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC29FAIRSIE",
@@ -173,7 +167,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC29FAIRSIE-SIE",
    "bet": {
     "team": "away",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
@@ -272,7 +266,10 @@
    "model_home": 0.174,
    "away_ticker": "KXNCAAWBGAME-26DEC29MURRSIU-MURR",
    "home_ticker": "KXNCAAWBGAME-26DEC29MURRSIU-SIU",
-   "bet": null
+   "bet": {
+    "team": "away",
+    "status": "resting"
+   }
   },
   {
    "event": "KXNCAAWBGAME-26DEC29FURUNCG",
