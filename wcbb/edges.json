@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-28",
- "updated_utc": "2026-12-29T00:50:12Z",
+ "updated_utc": "2026-12-29T01:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC28FRESBGSU",
@@ -146,10 +146,7 @@
    "model_home": 0.993,
    "away_ticker": "KXNCAAWBGAME-26DEC28NORFUVA-NORF",
    "home_ticker": "KXNCAAWBGAME-26DEC28NORFUVA-UVA",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC28USAAUB",
