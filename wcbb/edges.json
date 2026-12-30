@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-30",
- "updated_utc": "2026-12-30T13:50:15Z",
+ "updated_utc": "2026-12-30T14:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC30DAYGMU",
@@ -189,7 +189,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC30DUQRICH-RICH",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
