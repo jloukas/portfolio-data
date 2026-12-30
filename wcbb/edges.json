@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-29",
- "updated_utc": "2026-12-29T23:50:05Z",
+ "updated_utc": "2026-12-30T00:50:08Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC29IOWAILL",
@@ -230,10 +230,7 @@
    "model_home": 0.79,
    "away_ticker": "KXNCAAWBGAME-26DEC29TNTCETSU-TNTC",
    "home_ticker": "KXNCAAWBGAME-26DEC29TNTCETSU-ETSU",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC29RUTGIND",
