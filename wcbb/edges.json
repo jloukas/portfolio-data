@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-30",
- "updated_utc": "2026-12-30T17:50:15Z",
+ "updated_utc": "2026-12-30T19:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC30DAYGMU",
@@ -52,7 +52,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC30CHARTEM-TEM",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
@@ -78,7 +78,7 @@
    "home_ticker": "KXNCAAWBGAME-26DEC30PRELONG-LONG",
    "bet": {
     "team": "home",
-    "status": "resting"
+    "status": "filled"
    }
   },
   {
