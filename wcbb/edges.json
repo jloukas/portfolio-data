@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-30",
- "updated_utc": "2026-12-31T02:50:15Z",
+ "updated_utc": "2026-12-31T03:50:01Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC30DAYGMU",
@@ -516,10 +516,7 @@
    "model_home": 0.224,
    "away_ticker": "KXNCAAWBGAME-26DEC30GCSJSU-GC",
    "home_ticker": "KXNCAAWBGAME-26DEC30GCSJSU-SJSU",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC30NEVHAW",
