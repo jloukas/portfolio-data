@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-31",
- "updated_utc": "2026-12-31T19:50:02Z",
+ "updated_utc": "2026-12-31T20:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC31LOUBC",
@@ -47,10 +47,17 @@
    "model_home": 0.114,
    "away_ticker": "KXNCAAWBGAME-26DEC31SIUEVAN-SIU",
    "home_ticker": "KXNCAAWBGAME-26DEC31SIUEVAN-EVAN",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
+   "bet": null
+  },
+  {
+   "event": "KXNCAAWBGAME-26DEC31UTRGVIW",
+   "away": "UT Rio Grande Valley",
+   "home": "Incarnate Word",
+   "tip_utc": "2026-12-31T18:00:00Z",
+   "model_home": 0.655,
+   "away_ticker": "KXNCAAWBGAME-26DEC31UTRGVIW-UTRGV",
+   "home_ticker": "KXNCAAWBGAME-26DEC31UTRGVIW-IW",
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31UVMME",
@@ -341,10 +348,7 @@
    "model_home": 0.446,
    "away_ticker": "KXNCAAWBGAME-26DEC31GASOULL-GASO",
    "home_ticker": "KXNCAAWBGAME-26DEC31GASOULL-ULL",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31WEBNAU",
@@ -647,16 +651,6 @@
    "model_home": 0.987,
    "away_ticker": "KXNCAAWBGAME-26DEC31ALASCAR-ALA",
    "home_ticker": "KXNCAAWBGAME-26DEC31ALASCAR-SCAR",
-   "bet": null
-  },
-  {
-   "event": "KXNCAAWBGAME-26DEC31UTRGVIW",
-   "away": "UT Rio Grande Valley",
-   "home": "Incarnate Word",
-   "tip_utc": "2027-01-01T00:30:00Z",
-   "model_home": 0.655,
-   "away_ticker": "KXNCAAWBGAME-26DEC31UTRGVIW-UTRGV",
-   "home_ticker": "KXNCAAWBGAME-26DEC31UTRGVIW-IW",
    "bet": null
   },
   {
