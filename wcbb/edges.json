@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-31",
- "updated_utc": "2026-12-31T07:50:15Z",
+ "updated_utc": "2026-12-31T08:50:01Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC31LOUBC",
@@ -44,10 +44,7 @@
    "model_home": 0.114,
    "away_ticker": "KXNCAAWBGAME-26DEC31SIUEVAN-SIU",
    "home_ticker": "KXNCAAWBGAME-26DEC31SIUEVAN-EVAN",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31UVMME",
@@ -93,10 +90,7 @@
    "model_home": 0.348,
    "away_ticker": "KXNCAAWBGAME-26DEC31MARQPROV-MARQ",
    "home_ticker": "KXNCAAWBGAME-26DEC31MARQPROV-PROV",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31SMUWAKE",
@@ -129,10 +123,7 @@
    "model_home": 0.563,
    "away_ticker": "KXNCAAWBGAME-26DEC31SEMOEIU-SEMO",
    "home_ticker": "KXNCAAWBGAME-26DEC31SEMOEIU-EIU",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31CARKFGCU",
@@ -260,10 +251,7 @@
    "model_home": 0.583,
    "away_ticker": "KXNCAAWBGAME-26DEC31UALRSTET-UALR",
    "home_ticker": "KXNCAAWBGAME-26DEC31UALRSTET-STET",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31HCUAMCC",
@@ -273,10 +261,7 @@
    "model_home": 0.533,
    "away_ticker": "KXNCAAWBGAME-26DEC31HCUAMCC-HCU",
    "home_ticker": "KXNCAAWBGAME-26DEC31HCUAMCC-AMCC",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31ALBYMASSL",
@@ -299,10 +284,7 @@
    "model_home": 0.75,
    "away_ticker": "KXNCAAWBGAME-26DEC31LIPUWGA-LIP",
    "home_ticker": "KXNCAAWBGAME-26DEC31LIPUWGA-UWGA",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31NIUYSU",
@@ -332,10 +314,7 @@
    "model_home": 0.45,
    "away_ticker": "KXNCAAWBGAME-26DEC31GASOULL-GASO",
    "home_ticker": "KXNCAAWBGAME-26DEC31GASOULL-ULL",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31WEBNAU",
@@ -381,10 +360,7 @@
    "model_home": 0.589,
    "away_ticker": "KXNCAAWBGAME-26DEC31SDAKBSU-SDAK",
    "home_ticker": "KXNCAAWBGAME-26DEC31SDAKBSU-BSU",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31SACCSN",
@@ -394,10 +370,7 @@
    "model_home": 0.298,
    "away_ticker": "KXNCAAWBGAME-26DEC31SACCSN-SAC",
    "home_ticker": "KXNCAAWBGAME-26DEC31SACCSN-CSN",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31SCUDEN",
@@ -479,10 +452,7 @@
    "model_home": 0.903,
    "away_ticker": "KXNCAAWBGAME-26DEC31SMCUSD-SMC",
    "home_ticker": "KXNCAAWBGAME-26DEC31SMCUSD-USD",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31IDHOUTU",
@@ -611,10 +581,7 @@
    "model_home": 0.668,
    "away_ticker": "KXNCAAWBGAME-26DEC31UCRVCP-UCRV",
    "home_ticker": "KXNCAAWBGAME-26DEC31UCRVCP-CP",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31ILSTMURR",
@@ -624,10 +591,7 @@
    "model_home": 0.659,
    "away_ticker": "KXNCAAWBGAME-26DEC31ILSTMURR-ILST",
    "home_ticker": "KXNCAAWBGAME-26DEC31ILSTMURR-MURR",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31ALASCAR",
@@ -647,10 +611,7 @@
    "model_home": 0.662,
    "away_ticker": "KXNCAAWBGAME-26DEC31UTRGVIW-UTRGV",
    "home_ticker": "KXNCAAWBGAME-26DEC31UTRGVIW-IW",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31CCARLT",
@@ -670,10 +631,7 @@
    "model_home": 0.567,
    "away_ticker": "KXNCAAWBGAME-26DEC31GASTUSA-GAST",
    "home_ticker": "KXNCAAWBGAME-26DEC31GASTUSA-USA",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31UVUCSB",
@@ -693,10 +651,7 @@
    "model_home": 0.368,
    "away_ticker": "KXNCAAWBGAME-26DEC31OKLAMISS-OKLA",
    "home_ticker": "KXNCAAWBGAME-26DEC31OKLAMISS-MISS",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31DUKEUVA",
