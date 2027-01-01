@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2027-01-01",
- "updated_utc": "2027-01-01T11:50:06Z",
+ "updated_utc": "2027-01-01T13:50:16Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-27JAN01MICHPUR",
@@ -81,7 +81,7 @@
    "away_ticker": "KXNCAAWBGAME-27JAN01HOFNE-HOF",
    "home_ticker": "KXNCAAWBGAME-27JAN01HOFNE-NE",
    "bet": {
-    "team": "home",
+    "team": "away",
     "status": "resting"
    }
   },
