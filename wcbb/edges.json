@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2027-01-01",
- "updated_utc": "2027-01-01T20:50:08Z",
+ "updated_utc": "2027-01-01T21:50:00Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-27JAN01MICHPUR",
@@ -123,10 +123,7 @@
    "model_home": 0.996,
    "away_ticker": "KXNCAAWBGAME-27JAN01RIDFAIR-RID",
    "home_ticker": "KXNCAAWBGAME-27JAN01RIDFAIR-FAIR",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-27JAN01IOWAMSU",
