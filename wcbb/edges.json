@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2027-01-01",
- "updated_utc": "2027-01-01T13:50:16Z",
+ "updated_utc": "2027-01-01T15:50:05Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-27JAN01MICHPUR",
@@ -31,10 +31,7 @@
    "model_home": 0.621,
    "away_ticker": "KXNCAAWBGAME-27JAN01ELONDREX-ELON",
    "home_ticker": "KXNCAAWBGAME-27JAN01ELONDREX-DREX",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-27JAN01SIEIONA",
