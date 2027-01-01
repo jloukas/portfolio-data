@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-31",
- "updated_utc": "2026-12-31T23:50:07Z",
+ "updated_utc": "2027-01-01T00:50:08Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC31LOUBC",
@@ -461,16 +461,6 @@
    }
   },
   {
-   "event": "KXNCAAWBGAME-26DEC31SMCUSD",
-   "away": "Saint Mary's",
-   "home": "San Diego",
-   "tip_utc": "2026-12-31T21:00:00Z",
-   "model_home": 0.903,
-   "away_ticker": "KXNCAAWBGAME-26DEC31SMCUSD-SMC",
-   "home_ticker": "KXNCAAWBGAME-26DEC31SMCUSD-USD",
-   "bet": null
-  },
-  {
    "event": "KXNCAAWBGAME-26DEC31IDHOUTU",
    "away": "Idaho",
    "home": "Utah Tech",
@@ -511,6 +501,16 @@
    "model_home": 0.004,
    "away_ticker": "KXNCAAWBGAME-26DEC31MTSTPRST-MTST",
    "home_ticker": "KXNCAAWBGAME-26DEC31MTSTPRST-PRST",
+   "bet": null
+  },
+  {
+   "event": "KXNCAAWBGAME-26DEC31SMCUSD",
+   "away": "Saint Mary's",
+   "home": "San Diego",
+   "tip_utc": "2026-12-31T22:00:00Z",
+   "model_home": 0.903,
+   "away_ticker": "KXNCAAWBGAME-26DEC31SMCUSD-SMC",
+   "home_ticker": "KXNCAAWBGAME-26DEC31SMCUSD-USD",
    "bet": null
   },
   {
@@ -617,10 +617,7 @@
    "model_home": 0.651,
    "away_ticker": "KXNCAAWBGAME-26DEC31ILSTMURR-ILST",
    "home_ticker": "KXNCAAWBGAME-26DEC31ILSTMURR-MURR",
-   "bet": {
-    "team": "away",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31ALASCAR",
