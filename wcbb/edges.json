@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2026-12-31",
- "updated_utc": "2027-01-01T00:50:08Z",
+ "updated_utc": "2027-01-01T01:50:02Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-26DEC31LOUBC",
@@ -667,10 +667,7 @@
    "model_home": 0.367,
    "away_ticker": "KXNCAAWBGAME-26DEC31OKLAMISS-OKLA",
    "home_ticker": "KXNCAAWBGAME-26DEC31OKLAMISS-MISS",
-   "bet": {
-    "team": "home",
-    "status": "resting"
-   }
+   "bet": null
   },
   {
    "event": "KXNCAAWBGAME-26DEC31DUKEUVA",
