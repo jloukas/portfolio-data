@@ -1,7 +1,7 @@
 {
  "format": 1,
  "date": "2027-01-01",
- "updated_utc": "2027-01-01T15:50:05Z",
+ "updated_utc": "2027-01-01T17:50:15Z",
  "games": [
   {
    "event": "KXNCAAWBGAME-27JAN01MICHPUR",
@@ -67,7 +67,10 @@
    "model_home": 0.102,
    "away_ticker": "KXNCAAWBGAME-27JAN01SHUNIAG-SHU",
    "home_ticker": "KXNCAAWBGAME-27JAN01SHUNIAG-NIAG",
-   "bet": null
+   "bet": {
+    "team": "away",
+    "status": "resting"
+   }
   },
   {
    "event": "KXNCAAWBGAME-27JAN01HOFNE",
@@ -103,7 +106,10 @@
    "model_home": 0.931,
    "away_ticker": "KXNCAAWBGAME-27JAN01CAMPWM-CAMP",
    "home_ticker": "KXNCAAWBGAME-27JAN01CAMPWM-WM",
-   "bet": null
+   "bet": {
+    "team": "home",
+    "status": "resting"
+   }
   },
   {
    "event": "KXNCAAWBGAME-27JAN01UICBEL",
